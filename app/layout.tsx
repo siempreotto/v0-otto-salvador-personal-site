@@ -23,13 +23,13 @@ export const metadata: Metadata = {
     siteName: 'Otto Salvador',
     title: siteTitle,
     description: siteDescription,
-    images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'Otto Salvador' }],
+    images: [{ url: '/og-image-2.jpg', width: 1200, height: 630, alt: 'Otto Salvador' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: siteTitle,
     description: siteDescription,
-    images: ['/og-image.jpg'],
+    images: ['/og-image-2.jpg'],
   },
   other: {
     'business-profile-verification': 'zZwe2HBdHPPw_uNUTVekBtsKD21fP3dq4LO8FA_N4eE',
@@ -38,6 +38,7 @@ export const metadata: Metadata = {
     icon: [
       { url: '/icon-32x32.png', sizes: '32x32', type: 'image/png' },
       { url: '/icon-192x192.png', sizes: '192x192', type: 'image/png' },
+      { url: '/icon.svg', type: 'image/svg+xml' },
     ],
     apple: '/apple-icon.png',
   },
